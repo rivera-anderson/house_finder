@@ -1,0 +1,13 @@
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+.idea/
+*.iml
+android/.gradle/
+android/local.properties
+
+# No subir
+_respaldo_antes_api/
+Claude outputs/
+*.apk
